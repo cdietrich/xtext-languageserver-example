@@ -63,7 +63,7 @@
         "esbuild": "0.28.2"
     },
     "dependencies": {
-        "vscode-languageclient": "^11.0.0"
+        "vscode-languageclient": "^12.0.0"
     },
     "scripts": {
         "prepare": "npm run compile",
