@@ -7,7 +7,7 @@ This is an [Example](https://github.com/xtext/xtext-languageserver-example/blob/
 
 ## Quickstart
 
-Requires Visual Studio Code (VS Code) with version 1.4.0 or greater to be on the path as `code` and Java 8+ available as `java`.
+Requires Visual Studio Code (VS Code) with version 1.146.0 or greater to be on the path as `code` and Java 8+ available as `java`.
 
 - Run `./gradlew startCode`
 
